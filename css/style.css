@@ -737,7 +737,7 @@ body.mg-site { margin: 0; background: var(--bg); color: var(--ink); font-family:
   .mg-site .site-navigation > div:nth-child(2), .mg-site .desktop-nav { display:none; }
   .mg-site .mobile-only { display:inline-flex; }
   .mg-site #mobile-menu-button { position:static; transform:none; min-width:48px; min-height:48px; align-items:center; justify-content:center; color:var(--nav-ink); border:1px solid var(--nav-line); border-radius:4px; background:transparent; }
-  .mg-site #mobile-menu { display:block; position:fixed; z-index:150; inset:0 auto 0 0; width:min(330px, 88vw); overflow:auto; transform:translateX(-100%); background:#142830; color:#f5f8f8; transition:transform .25s; }
+  .mg-site #mobile-menu { display:block; position:fixed; z-index:150; inset:0 0 0 auto; width:min(330px, 88vw); overflow:auto; transform:translateX(100%); background:#142830; color:#f5f8f8; transition:transform .25s; }
   .mg-site #mobile-menu.translate-x-0 { transform:translateX(0); }
   .mg-site #mobile-menu nav a { min-height:44px; }
   .mg-site #mobile-menu nav svg { flex:none; }
