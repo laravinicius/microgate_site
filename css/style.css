@@ -614,7 +614,7 @@ body.mg-site { margin: 0; background: var(--bg); color: var(--ink); font-family:
 .mg-site .site-navigation > div:nth-child(2) { display: flex; justify-content: flex-end; margin: 0; padding: 0; max-width: none; flex: 1; }
 .mg-site .desktop-nav { display: flex; justify-content: flex-end; }
 .mg-site .desktop-nav > div { justify-content: flex-end; flex-wrap: nowrap; gap: 1px; }
-.mg-site .desktop-nav a { min-height: 44px; padding: 8px 8px; border: 0; border-radius: 0; white-space: nowrap; color: var(--nav-ink); font: 600 12px/1.2 var(--body); }
+.mg-site .desktop-nav a { min-height: 44px; padding: 8px 8px; border: 0; border-radius: 0; white-space: nowrap; color: var(--nav-ink); font: 600 14px/1.2 var(--body); }
 .mg-site .desktop-nav a:hover, .mg-site .desktop-nav a:focus-visible { color: var(--nav-accent); background: transparent; }
 .mg-site .desktop-nav > div > a > i, .mg-site .desktop-nav > div > a > svg, .mg-site .desktop-nav > div > .group > a > i:first-child, .mg-site .desktop-nav > div > .group > a > svg:first-child { display: none; }
 .mg-site .desktop-nav .group:hover > div, .mg-site .desktop-nav .group:focus-within > div { visibility: visible; opacity: 1; }
@@ -739,7 +739,8 @@ body.mg-site { margin: 0; background: var(--bg); color: var(--ink); font-family:
   .mg-site #mobile-menu-button { position:static; transform:none; min-width:48px; min-height:48px; align-items:center; justify-content:center; color:var(--nav-ink); border:1px solid var(--nav-line); border-radius:4px; background:transparent; }
   .mg-site #mobile-menu { display:block; position:fixed; z-index:150; inset:0 0 0 auto; width:min(330px, 88vw); overflow:auto; transform:translateX(100%); background:#142830; color:#f5f8f8; transition:transform .25s; }
   .mg-site #mobile-menu.translate-x-0 { transform:translateX(0); }
-  .mg-site #mobile-menu nav a { min-height:44px; }
+  .mg-site #mobile-menu nav a { min-height:44px; font-size:1.0625rem; }
+  .mg-site #mobile-menu nav > div a { font-size:.9375rem; }
   .mg-site #mobile-menu nav svg { flex:none; }
   .mg-site #menu-overlay { display:block; position:fixed; z-index:140; inset:0; background:rgba(0,0,0,.7); }
   .mg-site #menu-overlay.hidden { display:none; }
