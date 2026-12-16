@@ -89,8 +89,10 @@ async function sync() {
     }
   }));
 
-  const dataJson = JSON.stringify(videos, null, 2);
-  const schemaJson = JSON.stringify(schema, null, 2).replace(/</g, '\\u003c');
+  const dataJson = JSON.stringify(videos, null, 2).replace(/\n/g, data.includes('\r\n') ? '\r\n' : '\n');
+  const schemaJson = JSON.stringify(schema, null, 2)
+    .replace(/</g, '\\u003c')
+    .replace(/\n/g, page.includes('\r\n') ? '\r\n' : '\n');
   const updatedData = data.replace(dataPattern, () => `window.DICAS_TI_VIDEOS = ${dataJson};`);
   const updatedPage = page.replace(schemaPattern, (_, start, __, end) => start + schemaJson + end);
 
