@@ -97,6 +97,14 @@ docker compose down
 
 ## Contribuição
 
+### Sincronização de Dicas de TI
+
+O [workflow de Dicas de TI](https://github.com/laravinicius/microgate_site/actions/workflows/sync-nic-videos.yml) consulta o [catálogo do Cidadão na Rede](https://cidadaonarede.nic.br/pt/videos) a cada quatro horas. Ele incorpora publicações a partir de 04/08/2026, preserva a seleção anterior e atualiza os dados estruturados da página. A página inicial mostra os três vídeos mais recentes.
+
+Quando houver alterações, o workflow executa o build para atualizar a versão do cache e envia os arquivos gerados à branch principal. A publicação no domínio depende da implantação dessa branch na Hostinger. Se a consulta falhar, a versão publicada continua disponível. É possível executar o workflow manualmente pela aba Actions.
+
+Para conferir a integração localmente, use `npm ci`, `node scripts/sync-nic-videos.js` e `npm run build`.
+
 Para contribuir com o projeto, por favor, entre em contato com a equipe de desenvolvimento da Microgate IT Solutions.
 
 ## Licença
