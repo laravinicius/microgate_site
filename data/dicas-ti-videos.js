@@ -3,6 +3,13 @@
 
 window.DICAS_TI_VIDEOS = [
   {
+    "id": "kFRCEYLAis8",
+    "titulo": "Guarde os comprovantes de compras online",
+    "descricao": "Fez uma compra online? Guarde os comprovantes. Em caso de qualquer problema, como recebimento de produto diferente do anunciado, defeito, extravio ou golpe, esses comprovantes poderão ajudar a resolver a situação.",
+    "categoria": "Segurança",
+    "publicadoEm": "2026-12-29"
+  },
+  {
     "id": "VBoL702qYtA",
     "titulo": "Finalize suas compras no marketplace",
     "descricao": "Marketplaces são plataformas de comércio eletrônico que reúnem diversos vendedores. Essas plataformas geralmente oferecem mecanismos de proteção para as compras, mas não estão livres de vendedores mal-intencionados, que tentam fechar o negócio por fora para burlar essas proteções. Entenda por que negociar fora do marketplace é arriscado e como se proteger.",
